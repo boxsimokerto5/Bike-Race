@@ -1,0 +1,6 @@
+{
+  "name": "Gowes Juara",
+  "description": "Game balap sepeda 3D dengan tiga lintasan indah, efek slipstream, sprint stamina, dan peloton lawan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
